@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashraf Uddin Ahmed | Portfolio</title>
+  <!-- পরের ধাপে style.css লিংক করা হবে -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Ashraf<span>.dev</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <!-- JS দিয়ে থিম পরিবর্তনের বাটন -->
+      <button id="theme-toggle" aria-label="Toggle Dark Mode">🌓</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="greeting">Hello, I'm</p>
+        <h1>Ashraf Uddin Ahmed</h1>
+        <h2 id="role-text">Full-Stack &amp; Applied AI Engineer</h2>
+        <p class="hero-desc">
+          CSE Undergraduate at Southeast University. Building scalable web applications and intelligent AI automation systems.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- ডান পাশের ছবির অংশ -->
+      <div class="hero-image">
+        <img src="profile.jpg" alt="Ashraf Uddin Ahmed">
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <p>
+          I specialize in modern full-stack development and applied AI workflows. Currently focusing on Federated Learning, Edge AI research, and shipping production-grade SaaS products.
+        </p>
+        <div class="education-box">
+          <h3>Education</h3>
+          <p><strong>B.Sc. in Computer Science &amp; Engineering</strong></p>
+          <p>Southeast University (SEU), Dhaka | CGPA: 3.86</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML5 / CSS3</li>
+            <li>JavaScript (ES6+) / TypeScript</li>
+            <li>React / Next.js</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Backend &amp; Database</h3>
+          <ul>
+            <li>Node.js / NestJS</li>
+            <li>Python / FastAPI</li>
+            <li>PostgreSQL / MongoDB</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>AI &amp; Tools</h3>
+          <ul>
+            <li>LangChain / LangGraph</li>
+            <li>RAG Pipelines</li>
+            <li>Git / Docker</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (JS Filterable) -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Featured Projects</h2>
+      
+      <!-- JS দিয়ে ফিল্টার করার বাটন -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai">AI &amp; SaaS</button>
+        <button class="filter-btn" data-filter="web">Full-Stack Web</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-category="ai">
+          <h3>Aria (ariadesk.app)</h3>
+          <p>Multi-tenant B2B customer support and order automation platform with RAG retrieval, voice/image processing, and courier risk analysis.</p>
+          <p class="tech-stack">Next.js • NestJS • PostgreSQL • LangGraph</p>
+          <div class="project-links">
+            <a href="https://ariadesk.app" target="_blank">Live Demo</a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="web">
+          <h3>AudioLux</h3>
+          <p>Full-stack e-commerce platform featuring a customer storefront and a complete inventory &amp; order management admin dashboard.</p>
+          <p class="tech-stack">Next.js • NestJS • Neon PostgreSQL</p>
+          <div class="project-links">
+            <a href="https://audiolux-web.vercel.app/" target="_blank">Live Demo</a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="web">
+          <h3>Creators' Vault</h3>
+          <p>Digital asset and content management web application built with modern authentication and relational database architecture.</p>
+          <p class="tech-stack">Next.js • Prisma • PostgreSQL</p>
+          <div class="project-links">
+            <a href="https://github.com/thevoid404" target="_blank">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Get In Touch</h2>
+      <form id="contact-form" class="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn primary">Send Message</button>
+        <!-- JS দিয়ে ফর্ম সাবমিট মেসেজ দেখানোর জায়গা -->
+        <p id="form-status"></p>
+      </form>
+
+      <div class="social-links">
+        <a href="https://github.com/thevoid404" target="_blank">GitHub</a> |
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="year">2026</span> Ashraf Uddin Ahmed. All rights reserved.</p>
+  </footer>
+
+  <!-- পরের ধাপে script.js লিংক করা হবে -->
+  <script src="script.js"></script>
+</body>
+</html>
